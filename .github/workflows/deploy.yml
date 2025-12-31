@@ -4,6 +4,12 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'serverless.yml'
+      - 'src/**'
+      - 'handler.js'
+      - 'package.json'
+      - '.github/workflows/**'
 
 jobs:
   deploy:
